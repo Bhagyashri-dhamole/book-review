@@ -49,9 +49,12 @@ npm run dev    # starts Vite on http://localhost:5173 with proxy to backend
 
 ## Live Demo
 You can deploy easily:
-- **Backend:** Render / Railway / Fly.io
-- **DB:** MongoDB Atlas
-- **Frontend:** Netlify / Vercel (set `VITE_API_BASE` or keep proxy for local)
+- **Backend:** [Render / Railway / Fly.io](https://book-review-ai4y.onrender.com)
+- **DB:**mongodb+srv://bhagyashridhamole30:57j7AQ5v0pWVnRo3@cluster0.zelzvvi.mongodb.net/
+- **Frontend:** sweet-pika-926aff.netlify.app
+
+
+
 
 ## Evaluation Checklist
 - ✅ Functionality
